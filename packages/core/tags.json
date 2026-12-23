@@ -25,6 +25,21 @@
     "read",
     "study"
   ],
+  "air-conditioner": [
+    "ac",
+    "air conditioner",
+    "atmosphere",
+    "aviation",
+    "climate",
+    "cold",
+    "cooling",
+    "flight",
+    "home",
+    "hvac",
+    "sky",
+    "temperature",
+    "ventilation"
+  ],
   "air-traffic-control": [
     "air traffic control",
     "atmosphere",
@@ -290,6 +305,17 @@
     "framework",
     "logo"
   ],
+  "antenna": [
+    "aerial",
+    "broadcast",
+    "radio",
+    "reception",
+    "signal",
+    "television",
+    "tower",
+    "tv",
+    "wireless"
+  ],
   "aperture": [
     "camera",
     "lens",
@@ -330,6 +356,19 @@
     "math",
     "roughly",
     "same"
+  ],
+  "ar-cube": [
+    "3d",
+    "ar cube",
+    "augmented reality",
+    "box",
+    "object",
+    "phone",
+    "shape",
+    "technology",
+    "view",
+    "volume",
+    "vr"
   ],
   "archive": [
     "backup",
@@ -1500,6 +1539,17 @@
     "medical",
     "snake"
   ],
+  "aspect-ratio": [
+    "aspect ratio",
+    "crop",
+    "dimensions",
+    "format",
+    "frame",
+    "proportion",
+    "resize",
+    "screen",
+    "size"
+  ],
   "asterisk": [
     "footnote",
     "star",
@@ -1580,6 +1630,17 @@
     "celebration",
     "float",
     "party"
+  ],
+  "ballot-box": [
+    "ballot box",
+    "choice",
+    "democracy",
+    "election",
+    "government",
+    "politics",
+    "poll",
+    "vote",
+    "voting"
   ],
   "bandaids": [
     "first aid",
@@ -2163,6 +2224,57 @@
     "footwear",
     "shoe"
   ],
+  "border-all": [
+    "border all",
+    "borders",
+    "cells",
+    "editor",
+    "frame",
+    "grid",
+    "lines",
+    "outline",
+    "spreadsheet",
+    "table"
+  ],
+  "border-none": [
+    "border none",
+    "borders",
+    "cells",
+    "clear",
+    "dotted",
+    "empty",
+    "grid",
+    "no border",
+    "no signal",
+    "off",
+    "remove",
+    "spreadsheet",
+    "table",
+    "zero"
+  ],
+  "border-outer": [
+    "border outer",
+    "borders",
+    "box",
+    "cells",
+    "frame",
+    "grid",
+    "outline",
+    "outside",
+    "spreadsheet",
+    "table"
+  ],
+  "border-style": [
+    "border style",
+    "dashed",
+    "design",
+    "dotted",
+    "line",
+    "outline",
+    "pattern",
+    "solid",
+    "stroke"
+  ],
   "boules": [
     "ball",
     "game",
@@ -2607,6 +2719,17 @@
     "minimal",
     "plain",
     "transport",
+    "vehicle"
+  ],
+  "caravan": [
+    "camper",
+    "camping",
+    "mobile home",
+    "rv",
+    "trailer",
+    "travel",
+    "trip",
+    "vacation",
     "vehicle"
   ],
   "cardholder": [
@@ -3551,6 +3674,57 @@
     "food",
     "fruit"
   ],
+  "chess-bishop": [
+    "board",
+    "chess bishop",
+    "diagonal",
+    "figure",
+    "game",
+    "piece",
+    "strategy",
+    "tactics"
+  ],
+  "chess-king": [
+    "board",
+    "checkmate",
+    "chess king",
+    "crown",
+    "figure",
+    "game",
+    "piece",
+    "strategy"
+  ],
+  "chess-knight": [
+    "board",
+    "chess knight",
+    "figure",
+    "game",
+    "horse",
+    "move",
+    "piece",
+    "strategy",
+    "tactics"
+  ],
+  "chess-queen": [
+    "board",
+    "chess queen",
+    "crown",
+    "figure",
+    "game",
+    "piece",
+    "royal",
+    "strategy"
+  ],
+  "chess-rook": [
+    "board",
+    "castle",
+    "chess rook",
+    "figure",
+    "game",
+    "piece",
+    "strategy",
+    "tower"
+  ],
   "church": [
     "cathedral",
     "chapel",
@@ -3656,11 +3830,55 @@
     "skyline",
     "urban"
   ],
+  "clear-formatting": [
+    "clean",
+    "clear formatting",
+    "editor",
+    "erase",
+    "plain",
+    "remove format",
+    "reset",
+    "style",
+    "text",
+    "typography"
+  ],
   "clipboard": [
     "board",
     "checklist",
     "notes",
     "task"
+  ],
+  "clipboard-check": [
+    "approved",
+    "board",
+    "checklist",
+    "clipboard check",
+    "complete",
+    "confirm",
+    "done",
+    "form",
+    "notes",
+    "report",
+    "success",
+    "survey",
+    "task",
+    "tick",
+    "verified"
+  ],
+  "clipboard-list": [
+    "board",
+    "bullet points",
+    "checklist",
+    "clipboard list",
+    "form",
+    "items",
+    "menu",
+    "notes",
+    "report",
+    "survey",
+    "task",
+    "tasks",
+    "todo"
   ],
   "clipboard-text": [
     "board",
@@ -3999,6 +4217,16 @@
     "mac",
     "shortcut"
   ],
+  "comment-quote": [
+    "chat",
+    "citation",
+    "comment quote",
+    "feedback",
+    "message",
+    "reply",
+    "review",
+    "testimonial"
+  ],
   "compass": [
     "direction",
     "navigation",
@@ -4027,6 +4255,17 @@
     "pc",
     "workstation"
   ],
+  "cone": [
+    "3d",
+    "figure",
+    "geometry",
+    "math",
+    "object",
+    "pyramid",
+    "shape",
+    "solid",
+    "volume"
+  ],
   "confetti": [
     "celebration",
     "festive",
@@ -4041,6 +4280,17 @@
     "tap to pay",
     "transaction",
     "wireless payment"
+  ],
+  "contract": [
+    "agreement",
+    "deal",
+    "document",
+    "file",
+    "legal",
+    "paper",
+    "sign",
+    "signature",
+    "terms"
   ],
   "cookie": [
     "biscuit",
@@ -4421,6 +4671,17 @@
     "shape",
     "volume"
   ],
+  "dart": [
+    "accuracy",
+    "aim",
+    "arrow",
+    "darts",
+    "game",
+    "pub",
+    "sport",
+    "target",
+    "throw"
+  ],
   "database": [
     "data",
     "server",
@@ -4769,6 +5030,20 @@
     "save",
     "transfer"
   ],
+  "drag-drop": [
+    "drag drop",
+    "droplet",
+    "grab",
+    "handle",
+    "interaction",
+    "liquid",
+    "move",
+    "opacity",
+    "place",
+    "reorder",
+    "transfer",
+    "water"
+  ],
   "dress": [
     "clothing",
     "fashion",
@@ -4848,6 +5123,28 @@
     "none",
     "off"
   ],
+  "earbuds": [
+    "airpods",
+    "audio",
+    "bluetooth",
+    "earphones",
+    "headphones",
+    "listen",
+    "music",
+    "sound",
+    "wireless"
+  ],
+  "easel": [
+    "art",
+    "artist",
+    "canvas",
+    "creative",
+    "drawing",
+    "painting",
+    "picture",
+    "stand",
+    "studio"
+  ],
   "egg": [
     "breakfast",
     "chicken",
@@ -4877,6 +5174,17 @@
     "building",
     "floors",
     "lift"
+  ],
+  "ellipse": [
+    "circle",
+    "design",
+    "figure",
+    "form",
+    "geometry",
+    "outline",
+    "oval",
+    "round",
+    "shape"
   ],
   "empty": [
     "blank",
@@ -4927,6 +5235,17 @@
     "unfold",
     "unlock"
   ],
+  "equals": [
+    "calculation",
+    "comparison",
+    "equal",
+    "math",
+    "operator",
+    "result",
+    "same",
+    "sign",
+    "symbol"
+  ],
   "eraser": [
     "clear",
     "delete",
@@ -4946,6 +5265,17 @@
     "escalator up",
     "north",
     "top"
+  ],
+  "ethernet": [
+    "cable",
+    "connection",
+    "internet",
+    "lan",
+    "network",
+    "port",
+    "rj45",
+    "socket",
+    "wired"
   ],
   "exam": [
     "assessment",
@@ -5033,6 +5363,20 @@
     "vision",
     "watch"
   ],
+  "face-id": [
+    "authentication",
+    "biometric",
+    "expression",
+    "face id",
+    "head",
+    "identity",
+    "login",
+    "person",
+    "recognition",
+    "scan",
+    "security",
+    "unlock"
+  ],
   "face-mask": [
     "expression",
     "face covering",
@@ -5118,6 +5462,17 @@
     "replay",
     "reverse",
     "speed"
+  ],
+  "faucet": [
+    "bathroom",
+    "drop",
+    "kitchen",
+    "pipe",
+    "plumbing",
+    "sink",
+    "tap",
+    "valve",
+    "water"
   ],
   "feather": [
     "bird",
@@ -5570,6 +5925,16 @@
     "reel",
     "sequence",
     "video"
+  ],
+  "find-replace": [
+    "change",
+    "editor",
+    "find replace",
+    "lookup",
+    "search",
+    "substitute",
+    "swap",
+    "text"
   ],
   "fingerprint": [
     "biometric",
@@ -6041,6 +6406,21 @@
     "joystick",
     "play"
   ],
+  "gantt-chart": [
+    "analytics",
+    "bars",
+    "data",
+    "gantt chart",
+    "graph",
+    "management",
+    "plan",
+    "project",
+    "roadmap",
+    "schedule",
+    "statistics",
+    "tasks",
+    "timeline"
+  ],
   "garage": [
     "car",
     "parking",
@@ -6098,6 +6478,17 @@
     "gear six",
     "mechanism",
     "settings"
+  ],
+  "gem": [
+    "crystal",
+    "diamond",
+    "jewel",
+    "luxury",
+    "precious",
+    "premium",
+    "ruby",
+    "stone",
+    "value"
   ],
   "gender-female": [
     "gender",
@@ -6475,11 +6866,82 @@
     "layout",
     "table"
   ],
+  "group-objects": [
+    "arrange",
+    "combine",
+    "design",
+    "group objects",
+    "join",
+    "layers",
+    "selection",
+    "together"
+  ],
   "guitar": [
     "band",
     "instrument",
     "music",
     "strings"
+  ],
+  "hamburger": [
+    "beef",
+    "burger",
+    "fast food",
+    "food",
+    "lunch",
+    "meal",
+    "restaurant",
+    "sandwich",
+    "snack"
+  ],
+  "hand": [
+    "finger",
+    "five",
+    "gesture",
+    "grab",
+    "palm",
+    "pan",
+    "raise",
+    "stop",
+    "tool",
+    "touch",
+    "wave"
+  ],
+  "hand-coins": [
+    "cash",
+    "cashback",
+    "charity",
+    "currency",
+    "donate",
+    "finance",
+    "finger",
+    "gesture",
+    "give",
+    "hand coins",
+    "money",
+    "palm",
+    "payment",
+    "payout",
+    "salary",
+    "tip",
+    "touch"
+  ],
+  "hand-heart": [
+    "care",
+    "charity",
+    "donate",
+    "favorite",
+    "finger",
+    "gesture",
+    "give",
+    "hand heart",
+    "help",
+    "kindness",
+    "like",
+    "love",
+    "palm",
+    "support",
+    "touch",
+    "volunteer"
   ],
   "hand-pointing": [
     "cursor",
@@ -6535,6 +6997,17 @@
     "plain",
     "purse"
   ],
+  "handshake": [
+    "agreement",
+    "business",
+    "contract",
+    "cooperation",
+    "deal",
+    "greeting",
+    "meeting",
+    "partnership",
+    "trust"
+  ],
   "hard-drive": [
     "disk",
     "hard drive",
@@ -6563,6 +7036,51 @@
     "number sign",
     "pound"
   ],
+  "haze": [
+    "air",
+    "dust",
+    "fog",
+    "forecast",
+    "mist",
+    "smog",
+    "sun",
+    "visibility",
+    "weather"
+  ],
+  "hdr": [
+    "camera",
+    "contrast",
+    "display",
+    "high dynamic range",
+    "image",
+    "mode",
+    "photo",
+    "quality",
+    "video"
+  ],
+  "head-circuit": [
+    "ai",
+    "artificial intelligence",
+    "brain",
+    "head circuit",
+    "machine learning",
+    "mind",
+    "neural",
+    "smart",
+    "technology",
+    "think"
+  ],
+  "headset": [
+    "audio",
+    "call center",
+    "customer service",
+    "gaming",
+    "headphones",
+    "helpdesk",
+    "microphone",
+    "operator",
+    "support"
+  ],
   "heart": [
     "favorite",
     "like",
@@ -6588,6 +7106,17 @@
     "heart rate",
     "pulse"
   ],
+  "helicopter": [
+    "air",
+    "aircraft",
+    "aviation",
+    "chopper",
+    "flight",
+    "fly",
+    "rescue",
+    "rotor",
+    "transport"
+  ],
   "hexagon": [
     "geometry",
     "polygon",
@@ -6602,6 +7131,28 @@
     "resolution",
     "sd",
     "top"
+  ],
+  "highlighter": [
+    "annotate",
+    "color",
+    "editor",
+    "emphasis",
+    "highlight",
+    "marker",
+    "pen",
+    "text",
+    "underline"
+  ],
+  "horse": [
+    "animal",
+    "equestrian",
+    "farm",
+    "head",
+    "nature",
+    "pony",
+    "race",
+    "riding",
+    "stallion"
   ],
   "hourglass": [
     "loading",
@@ -6652,6 +7203,29 @@
     "minimal",
     "plain",
     "residence"
+  ],
+  "hurricane": [
+    "cyclone",
+    "disaster",
+    "spiral",
+    "storm",
+    "tropical",
+    "typhoon",
+    "warning",
+    "weather",
+    "wind"
+  ],
+  "ice-cream": [
+    "cold",
+    "cone",
+    "dessert",
+    "food",
+    "gelato",
+    "ice cream",
+    "scoop",
+    "summer",
+    "sweet",
+    "treat"
   ],
   "identification-badge": [
     "credential",
@@ -6708,6 +7282,17 @@
     "rectangle",
     "shape"
   ],
+  "infinity": [
+    "boundless",
+    "continuous",
+    "endless",
+    "eternal",
+    "forever",
+    "infinite",
+    "loop",
+    "math",
+    "unlimited"
+  ],
   "info": [
     "about",
     "details",
@@ -6749,6 +7334,39 @@
     "set theory",
     "venn diagram"
   ],
+  "invoice": [
+    "accounting",
+    "bill",
+    "charge",
+    "document",
+    "dollar",
+    "file",
+    "finance",
+    "payment",
+    "receipt"
+  ],
+  "island": [
+    "beach",
+    "palm",
+    "paradise",
+    "resort",
+    "sea",
+    "summer",
+    "travel",
+    "tropical",
+    "vacation"
+  ],
+  "joystick": [
+    "arcade",
+    "console",
+    "controller",
+    "game",
+    "gamepad",
+    "gaming",
+    "play",
+    "retro",
+    "stick"
+  ],
   "key": [
     "enter",
     "keyboard",
@@ -6771,6 +7389,17 @@
     "desk lamp",
     "light",
     "lighting"
+  ],
+  "lasso": [
+    "area",
+    "design",
+    "freeform",
+    "loop",
+    "pick",
+    "rope",
+    "select",
+    "selection",
+    "tool"
   ],
   "layout": [
     "arrange",
@@ -6822,6 +7451,17 @@
     "round",
     "shape"
   ],
+  "lifebuoy": [
+    "aid",
+    "float",
+    "help",
+    "lifesaver",
+    "rescue",
+    "ring",
+    "safety",
+    "sos",
+    "support"
+  ],
   "lightbulb": [
     "bright",
     "idea",
@@ -6834,6 +7474,17 @@
     "innovation",
     "light",
     "lightbulb filament"
+  ],
+  "lighthouse": [
+    "beacon",
+    "coast",
+    "guide",
+    "harbor",
+    "light",
+    "marine",
+    "navigation",
+    "sea",
+    "tower"
   ],
   "lightning": [
     "bolt",
@@ -6858,6 +7509,20 @@
     "none",
     "off",
     "thunder"
+  ],
+  "line-height": [
+    "editor",
+    "graph",
+    "interval",
+    "leading",
+    "line height",
+    "paragraph",
+    "path",
+    "segment",
+    "spacing",
+    "stroke",
+    "text",
+    "typography"
   ],
   "line-segment": [
     "geometry",
@@ -7101,6 +7766,17 @@
     "unfold",
     "unlock"
   ],
+  "lungs": [
+    "anatomy",
+    "breathing",
+    "chest",
+    "health",
+    "medical",
+    "organ",
+    "oxygen",
+    "pulmonary",
+    "respiratory"
+  ],
   "magic-wand": [
     "magic wand"
   ],
@@ -7143,6 +7819,17 @@
     "new",
     "search",
     "zoom"
+  ],
+  "mailbox": [
+    "address",
+    "correspondence",
+    "delivery",
+    "inbox",
+    "letter",
+    "letterbox",
+    "mail",
+    "post",
+    "postal"
   ],
   "map-pin-line": [
     "atlas",
@@ -7212,6 +7899,28 @@
     "navigation",
     "paper map"
   ],
+  "martini": [
+    "alcohol",
+    "bar",
+    "beverage",
+    "club",
+    "cocktail",
+    "drink",
+    "glass",
+    "liquor",
+    "party"
+  ],
+  "masks-theater": [
+    "acting",
+    "art",
+    "comedy",
+    "culture",
+    "drama",
+    "masks theater",
+    "performance",
+    "stage",
+    "tragedy"
+  ],
   "math-operations": [
     "arithmetic",
     "calculate",
@@ -7248,6 +7957,28 @@
     "member of",
     "set theory"
   ],
+  "memory": [
+    "chip",
+    "component",
+    "computer",
+    "dimm",
+    "hardware",
+    "module",
+    "performance",
+    "ram",
+    "storage"
+  ],
+  "meteor": [
+    "asteroid",
+    "astronomy",
+    "comet",
+    "fall",
+    "fire",
+    "meteorite",
+    "sky",
+    "space",
+    "star"
+  ],
   "microphone": [
     "audio",
     "mic",
@@ -7264,6 +7995,40 @@
     "off",
     "record",
     "voice"
+  ],
+  "microphone-stage": [
+    "audio",
+    "concert",
+    "karaoke",
+    "mic",
+    "microphone stage",
+    "performance",
+    "record",
+    "sing",
+    "vocal",
+    "voice"
+  ],
+  "microscope": [
+    "analysis",
+    "biology",
+    "laboratory",
+    "lens",
+    "medicine",
+    "research",
+    "science",
+    "study",
+    "zoom"
+  ],
+  "microwave": [
+    "appliance",
+    "cooking",
+    "food",
+    "heat",
+    "home",
+    "kitchen",
+    "oven",
+    "reheat",
+    "timer"
   ],
   "minus": [
     "delete",
@@ -7292,6 +8057,17 @@
     "remove",
     "shape",
     "subtract"
+  ],
+  "money": [
+    "banknote",
+    "bill",
+    "cash",
+    "currency",
+    "dollar",
+    "finance",
+    "payment",
+    "price",
+    "salary"
   ],
   "monitor": [
     "computer",
@@ -7331,6 +8107,28 @@
     "moon stars",
     "night",
     "sky"
+  ],
+  "moped": [
+    "courier",
+    "delivery",
+    "motor",
+    "motorbike",
+    "ride",
+    "scooter",
+    "transport",
+    "vehicle",
+    "vespa"
+  ],
+  "mosque": [
+    "building",
+    "dome",
+    "islam",
+    "minaret",
+    "muslim",
+    "prayer",
+    "ramadan",
+    "religion",
+    "worship"
   ],
   "mouse": [
     "click",
@@ -7483,6 +8281,28 @@
     "nodes",
     "remove",
     "web"
+  ],
+  "newspaper": [
+    "article",
+    "headline",
+    "journal",
+    "magazine",
+    "media",
+    "news",
+    "press",
+    "publication",
+    "read"
+  ],
+  "noodles": [
+    "asian",
+    "bowl",
+    "chopsticks",
+    "food",
+    "pasta",
+    "ramen",
+    "restaurant",
+    "soup",
+    "wok"
   ],
   "not-equals": [
     "comparison",
@@ -7863,6 +8683,28 @@
     "number zero",
     "numeric"
   ],
+  "numpad": [
+    "code",
+    "dial",
+    "digits",
+    "input",
+    "keyboard",
+    "keypad",
+    "keys",
+    "numbers",
+    "pin"
+  ],
+  "nurse": [
+    "care",
+    "clinic",
+    "doctor",
+    "healthcare",
+    "hospital",
+    "medic",
+    "medical",
+    "person",
+    "staff"
+  ],
   "octagon": [
     "eight",
     "geometry",
@@ -7870,11 +8712,76 @@
     "shape",
     "stop"
   ],
+  "omega": [
+    "alphabet",
+    "greek",
+    "insert",
+    "letter",
+    "math",
+    "ohm",
+    "science",
+    "special character",
+    "symbol"
+  ],
+  "opacity": [
+    "alpha",
+    "blend",
+    "circle",
+    "contrast",
+    "design",
+    "layer",
+    "transparency",
+    "transparent",
+    "visibility"
+  ],
+  "option": [
+    "alt",
+    "command",
+    "key",
+    "keyboard",
+    "mac",
+    "macos",
+    "modifier",
+    "shortcut",
+    "symbol"
+  ],
+  "outlet": [
+    "charge",
+    "current",
+    "electric",
+    "electricity",
+    "energy",
+    "plug",
+    "power",
+    "socket",
+    "wall"
+  ],
+  "oven": [
+    "appliance",
+    "bake",
+    "cooker",
+    "cooking",
+    "food",
+    "heat",
+    "home",
+    "kitchen",
+    "stove"
+  ],
   "package": [
     "box",
     "delivery",
     "parcel",
     "shipping"
+  ],
+  "page-break": [
+    "divide",
+    "document",
+    "editor",
+    "page break",
+    "print",
+    "section",
+    "separator",
+    "split"
   ],
   "paint-brush": [
     "art",
@@ -7884,6 +8791,42 @@
     "paint",
     "paint brush",
     "stroke"
+  ],
+  "paint-bucket": [
+    "art",
+    "background",
+    "brush",
+    "color",
+    "design",
+    "draw",
+    "drop",
+    "fill",
+    "paint bucket",
+    "pour",
+    "tool"
+  ],
+  "paint-roller": [
+    "art",
+    "brush",
+    "color",
+    "decorate",
+    "draw",
+    "paint roller",
+    "renovation",
+    "style",
+    "tool",
+    "wall"
+  ],
+  "panorama": [
+    "180",
+    "camera",
+    "image",
+    "landscape",
+    "photo",
+    "picture",
+    "scenery",
+    "view",
+    "wide"
   ],
   "paper-plane": [
     "airplane",
@@ -7923,10 +8866,54 @@
     "clip",
     "office supply"
   ],
+  "paragraph": [
+    "block",
+    "editor",
+    "formatting",
+    "line",
+    "mark",
+    "pilcrow",
+    "text",
+    "typography",
+    "writing"
+  ],
   "parallelogram": [
     "geometry",
     "shape",
     "skew"
+  ],
+  "passport": [
+    "border",
+    "citizenship",
+    "document",
+    "id",
+    "identity",
+    "international",
+    "travel",
+    "trip",
+    "visa"
+  ],
+  "password": [
+    "asterisk",
+    "credentials",
+    "field",
+    "hidden",
+    "login",
+    "passcode",
+    "pin",
+    "secret",
+    "security"
+  ],
+  "path": [
+    "direction",
+    "distance",
+    "journey",
+    "map",
+    "navigation",
+    "points",
+    "route",
+    "trip",
+    "way"
   ],
   "pause": [
     "hold",
@@ -7943,6 +8930,18 @@
     "shape",
     "stop"
   ],
+  "paw-print": [
+    "animal",
+    "cat",
+    "dog",
+    "foot",
+    "paw print",
+    "pet",
+    "track",
+    "veterinary",
+    "wildlife",
+    "zoo"
+  ],
   "peace": [
     "anti war",
     "harmony",
@@ -7955,6 +8954,36 @@
     "edit",
     "editor",
     "tool",
+    "write"
+  ],
+  "pen-nib": [
+    "bezier",
+    "design",
+    "draw",
+    "edit",
+    "editor",
+    "fountain",
+    "illustration",
+    "ink",
+    "path",
+    "pen nib",
+    "tool",
+    "vector",
+    "write"
+  ],
+  "pencil-ruler": [
+    "architecture",
+    "design",
+    "drafting",
+    "draw",
+    "edit",
+    "editor",
+    "measure",
+    "pencil ruler",
+    "plan",
+    "stationery",
+    "tool",
+    "tools",
     "write"
   ],
   "pencil-simple": [
@@ -8008,6 +9037,86 @@
     "occult",
     "shape",
     "star"
+  ],
+  "person": [
+    "body",
+    "figure",
+    "human",
+    "individual",
+    "man",
+    "people",
+    "standing",
+    "user",
+    "woman"
+  ],
+  "person-bike": [
+    "bicycle",
+    "commute",
+    "cycling",
+    "cyclist",
+    "person bike",
+    "ride",
+    "route",
+    "sport",
+    "travel"
+  ],
+  "person-hike": [
+    "adventure",
+    "backpack",
+    "hiking",
+    "mountain",
+    "outdoor",
+    "person hike",
+    "stick",
+    "tourism",
+    "trail",
+    "trekking"
+  ],
+  "person-meditate": [
+    "calm",
+    "lotus",
+    "meditation",
+    "mindfulness",
+    "peace",
+    "person meditate",
+    "relax",
+    "wellness",
+    "yoga",
+    "zen"
+  ],
+  "person-run": [
+    "athlete",
+    "exercise",
+    "fitness",
+    "jog",
+    "person run",
+    "race",
+    "running",
+    "sport",
+    "sprint"
+  ],
+  "person-swim": [
+    "crawl",
+    "exercise",
+    "fitness",
+    "person swim",
+    "pool",
+    "sea",
+    "sport",
+    "swimmer",
+    "swimming",
+    "water"
+  ],
+  "person-walk": [
+    "human",
+    "move",
+    "pedestrian",
+    "person walk",
+    "route",
+    "sidewalk",
+    "steps",
+    "travel",
+    "walking"
   ],
   "perspective": [
     "3d",
@@ -8109,6 +9218,26 @@
     "smartphone",
     "telephone"
   ],
+  "pi": [
+    "circle",
+    "constant",
+    "greek",
+    "math",
+    "mathematics",
+    "number",
+    "science",
+    "symbol"
+  ],
+  "piano-keys": [
+    "instrument",
+    "keyboard",
+    "melody",
+    "midi",
+    "music",
+    "piano keys",
+    "song",
+    "synth"
+  ],
   "picture-in-picture": [
     "collapse",
     "enter",
@@ -8122,10 +9251,55 @@
     "money",
     "piggy bank"
   ],
+  "ping-pong": [
+    "ball",
+    "bat",
+    "game",
+    "match",
+    "paddle",
+    "ping pong",
+    "play",
+    "racket",
+    "sport",
+    "table tennis"
+  ],
+  "pizza": [
+    "cheese",
+    "delivery",
+    "fast food",
+    "food",
+    "italian",
+    "pepperoni",
+    "restaurant",
+    "slice",
+    "snack"
+  ],
   "placeholder": [
     "blank",
     "empty",
     "stub"
+  ],
+  "planet": [
+    "astronomy",
+    "cosmos",
+    "galaxy",
+    "orbit",
+    "ring",
+    "saturn",
+    "space",
+    "universe",
+    "world"
+  ],
+  "plant": [
+    "eco",
+    "garden",
+    "green",
+    "grow",
+    "leaf",
+    "nature",
+    "organic",
+    "seedling",
+    "sprout"
   ],
   "play": [
     "media control",
@@ -8223,6 +9397,28 @@
     "rectangle",
     "shape"
   ],
+  "podcast": [
+    "audio",
+    "broadcast",
+    "episode",
+    "listen",
+    "microphone",
+    "radio",
+    "show",
+    "streaming",
+    "voice"
+  ],
+  "prescription": [
+    "doctor",
+    "drug",
+    "medical",
+    "medicine",
+    "pharmacy",
+    "pills",
+    "recipe",
+    "rx",
+    "treatment"
+  ],
   "presentation": [
     "pitch",
     "slides",
@@ -8252,6 +9448,17 @@
     "no entry",
     "prohibit inset",
     "restrict"
+  ],
+  "projector": [
+    "beamer",
+    "cinema",
+    "film",
+    "meeting",
+    "movie",
+    "presentation",
+    "screen",
+    "slideshow",
+    "video"
   ],
   "pulse": [
     "heartbeat",
@@ -8344,10 +9551,47 @@
     "symbol",
     "unknown"
   ],
+  "rabbit": [
+    "animal",
+    "bunny",
+    "cute",
+    "ears",
+    "easter",
+    "fast",
+    "hare",
+    "nature",
+    "pet"
+  ],
+  "radar": [
+    "detect",
+    "discover",
+    "location",
+    "nearby",
+    "scan",
+    "search",
+    "signal",
+    "sonar",
+    "tracking"
+  ],
   "radical": [
     "math",
     "square root",
     "symbol"
+  ],
+  "radio": [
+    "antenna",
+    "audio",
+    "broadcast",
+    "choice",
+    "fm",
+    "input",
+    "music",
+    "option",
+    "receiver",
+    "retro",
+    "select",
+    "station",
+    "tuner"
   ],
   "radio-button": [
     "choice",
@@ -8358,6 +9602,17 @@
     "radio button",
     "select",
     "toggle"
+  ],
+  "radioactive": [
+    "atomic",
+    "danger",
+    "energy",
+    "hazard",
+    "nuclear",
+    "radiation",
+    "toxic",
+    "warning",
+    "waste"
   ],
   "rainbow": [
     "arc",
@@ -8372,6 +9627,17 @@
     "sky",
     "storage",
     "weather"
+  ],
+  "ranking": [
+    "competition",
+    "first",
+    "leaderboard",
+    "place",
+    "podium",
+    "rating",
+    "score",
+    "top",
+    "winner"
   ],
   "receipt": [
     "bill",
@@ -8417,6 +9683,30 @@
     "reuse",
     "sustainability"
   ],
+  "refrigerator": [
+    "appliance",
+    "cold",
+    "cooling",
+    "food",
+    "freezer",
+    "fridge",
+    "home",
+    "kitchen",
+    "storage"
+  ],
+  "remote-control": [
+    "buttons",
+    "channel",
+    "device",
+    "infrared",
+    "manage",
+    "media",
+    "operate",
+    "panel",
+    "remote control",
+    "television",
+    "tv"
+  ],
   "repeat": [
     "again",
     "loop",
@@ -8443,6 +9733,51 @@
     "rewind circle",
     "round",
     "shape"
+  ],
+  "ribbon": [
+    "awareness",
+    "campaign",
+    "cancer",
+    "charity",
+    "health",
+    "hope",
+    "solidarity",
+    "support",
+    "symbol"
+  ],
+  "road": [
+    "asphalt",
+    "drive",
+    "highway",
+    "lane",
+    "route",
+    "street",
+    "traffic",
+    "travel",
+    "way"
+  ],
+  "rotate-3d": [
+    "360",
+    "cube",
+    "flip",
+    "orbit",
+    "orientation",
+    "perspective",
+    "rotate 3d",
+    "spin",
+    "turn",
+    "view"
+  ],
+  "router": [
+    "connection",
+    "device",
+    "hub",
+    "internet",
+    "modem",
+    "network",
+    "signal",
+    "wifi",
+    "wireless"
   ],
   "rows": [
     "design",
@@ -8478,15 +9813,119 @@
     "table",
     "up"
   ],
+  "rss": [
+    "atom",
+    "blog",
+    "broadcast",
+    "feed",
+    "news",
+    "podcast",
+    "subscribe",
+    "syndication",
+    "updates"
+  ],
+  "sailboat": [
+    "boat",
+    "ocean",
+    "regatta",
+    "sail",
+    "sea",
+    "travel",
+    "vessel",
+    "wind",
+    "yacht"
+  ],
+  "satellite": [
+    "antenna",
+    "astronomy",
+    "broadcast",
+    "communication",
+    "gps",
+    "network",
+    "orbit",
+    "signal",
+    "space"
+  ],
+  "scales": [
+    "balance",
+    "compare",
+    "court",
+    "fairness",
+    "judge",
+    "justice",
+    "law",
+    "legal",
+    "weight"
+  ],
   "scan": [
     "document",
     "qr code",
     "scanner"
   ],
+  "school": [
+    "building",
+    "campus",
+    "college",
+    "education",
+    "flag",
+    "learning",
+    "students",
+    "study",
+    "university"
+  ],
   "screencast": [
     "broadcast",
     "capture",
     "screen recording"
+  ],
+  "screwdriver": [
+    "construction",
+    "diy",
+    "fix",
+    "hardware",
+    "repair",
+    "screw",
+    "settings",
+    "tool",
+    "workshop"
+  ],
+  "scribble": [
+    "curve",
+    "doodle",
+    "draw",
+    "freehand",
+    "handwriting",
+    "line",
+    "pen",
+    "sketch",
+    "squiggle"
+  ],
+  "scroll": [
+    "ancient",
+    "certificate",
+    "contract",
+    "document",
+    "history",
+    "legal",
+    "paper",
+    "parchment",
+    "script"
+  ],
+  "sd-card": [
+    "backup",
+    "bank",
+    "camera",
+    "chip",
+    "data",
+    "flash",
+    "id",
+    "media",
+    "memory card",
+    "micro sd",
+    "payment",
+    "sd card",
+    "storage",
+    "wallet"
   ],
   "seal": [
     "badge",
@@ -8599,6 +10038,17 @@
     "selection slash",
     "tool"
   ],
+  "shapes": [
+    "category",
+    "circle",
+    "design",
+    "elements",
+    "figures",
+    "geometry",
+    "objects",
+    "square",
+    "triangle"
+  ],
   "share-network": [
     "connections",
     "internet",
@@ -8679,6 +10129,28 @@
     "security",
     "shield warning"
   ],
+  "ship": [
+    "boat",
+    "cargo",
+    "cruise",
+    "ferry",
+    "marine",
+    "ocean",
+    "sea",
+    "travel",
+    "vessel"
+  ],
+  "shirt": [
+    "apparel",
+    "clothes",
+    "clothing",
+    "fashion",
+    "garment",
+    "merch",
+    "t shirt",
+    "tee",
+    "wear"
+  ],
   "shopping-bag": [
     "buy",
     "ecommerce",
@@ -8726,6 +10198,28 @@
     "shopping cart simple",
     "store",
     "trolley"
+  ],
+  "shovel": [
+    "construction",
+    "dig",
+    "garden",
+    "ground",
+    "snow",
+    "soil",
+    "spade",
+    "tool",
+    "work"
+  ],
+  "shower": [
+    "bath",
+    "bathroom",
+    "clean",
+    "home",
+    "hygiene",
+    "plumbing",
+    "spa",
+    "wash",
+    "water"
   ],
   "shuffle": [
     "mix",
@@ -8778,6 +10272,54 @@
     "outside",
     "sign out"
   ],
+  "signature": [
+    "agreement",
+    "approve",
+    "autograph",
+    "contract",
+    "document",
+    "handwriting",
+    "name",
+    "pen",
+    "sign"
+  ],
+  "signpost": [
+    "arrow",
+    "direction",
+    "guide",
+    "navigation",
+    "road",
+    "route",
+    "sign",
+    "way",
+    "wayfinding"
+  ],
+  "sim-card": [
+    "bank",
+    "carrier",
+    "cellular",
+    "chip",
+    "esim",
+    "id",
+    "mobile",
+    "network",
+    "operator",
+    "payment",
+    "phone",
+    "sim card",
+    "wallet"
+  ],
+  "siren": [
+    "alarm",
+    "alert",
+    "ambulance",
+    "danger",
+    "emergency",
+    "light",
+    "police",
+    "urgent",
+    "warning"
+  ],
   "skip-back": [
     "backward",
     "jump",
@@ -8823,6 +10365,17 @@
     "skip",
     "skip forward circle",
     "track"
+  ],
+  "skull": [
+    "bone",
+    "danger",
+    "death",
+    "halloween",
+    "head",
+    "pirate",
+    "poison",
+    "toxic",
+    "warning"
   ],
   "sliders": [
     "adjust",
@@ -8927,11 +10480,57 @@
     "vision",
     "watch"
   ],
+  "snooze": [
+    "alarm",
+    "delay",
+    "later",
+    "nap",
+    "pause",
+    "remind",
+    "rest",
+    "sleep",
+    "zzz"
+  ],
   "snowflake": [
     "cold",
     "frost",
     "snow",
     "winter"
+  ],
+  "soap": [
+    "bar",
+    "bathroom",
+    "bubbles",
+    "clean",
+    "foam",
+    "hands",
+    "hygiene",
+    "laundry",
+    "wash"
+  ],
+  "soccer-ball": [
+    "fifa",
+    "football",
+    "game",
+    "goal",
+    "match",
+    "play",
+    "round",
+    "soccer ball",
+    "sphere",
+    "sport",
+    "team"
+  ],
+  "solar-panel": [
+    "eco",
+    "electricity",
+    "energy",
+    "green",
+    "photovoltaic",
+    "power",
+    "renewable",
+    "solar panel",
+    "sun"
   ],
   "sort-ascending": [
     "a to z",
@@ -8952,6 +10551,29 @@
     "rank",
     "sort descending",
     "z to a"
+  ],
+  "spade": [
+    "card",
+    "casino",
+    "gambling",
+    "game",
+    "playing cards",
+    "poker",
+    "shape",
+    "spades",
+    "suit"
+  ],
+  "speaker-hifi": [
+    "audio",
+    "bass",
+    "loudspeaker",
+    "music",
+    "sound",
+    "speaker hifi",
+    "stereo",
+    "subwoofer",
+    "system",
+    "volume"
   ],
   "speaker-high": [
     "audio",
@@ -9074,6 +10696,17 @@
     "speaker x",
     "volume"
   ],
+  "spellcheck": [
+    "check",
+    "correct",
+    "editor",
+    "grammar",
+    "language",
+    "proofread",
+    "spelling",
+    "text",
+    "typo"
+  ],
   "spinner": [
     "loading",
     "progress",
@@ -9102,6 +10735,20 @@
     "separate",
     "split vertical",
     "y"
+  ],
+  "spray-can": [
+    "aerosol",
+    "art",
+    "bottle",
+    "canister",
+    "color",
+    "container",
+    "deodorant",
+    "graffiti",
+    "jerrycan",
+    "paint",
+    "spray can",
+    "tin"
   ],
   "square": [
     "box",
@@ -9203,6 +10850,17 @@
     "plain",
     "stack simple"
   ],
+  "stamp": [
+    "approve",
+    "certify",
+    "document",
+    "mark",
+    "notary",
+    "office",
+    "official",
+    "rubber stamp",
+    "seal"
+  ],
   "standard-definition": [
     "default",
     "normal",
@@ -9230,6 +10888,17 @@
     "rating",
     "star half"
   ],
+  "steering-wheel": [
+    "auto",
+    "car",
+    "control",
+    "drive",
+    "driver",
+    "driving",
+    "steering wheel",
+    "test drive",
+    "vehicle"
+  ],
   "steps": [
     "footsteps",
     "progress",
@@ -9245,6 +10914,22 @@
     "cancel",
     "halt",
     "media control"
+  ],
+  "stop-circle": [
+    "cancel",
+    "control",
+    "ellipse",
+    "end",
+    "geometry",
+    "halt",
+    "media",
+    "media control",
+    "playback",
+    "player",
+    "recording",
+    "round",
+    "shape",
+    "stop circle"
   ],
   "storefront": [
     "business",
@@ -9272,6 +10957,17 @@
     "subset proper of",
     "venn"
   ],
+  "subtitles": [
+    "accessibility",
+    "captions",
+    "cc",
+    "language",
+    "movie",
+    "text",
+    "transcript",
+    "translation",
+    "video"
+  ],
   "subtract": [
     "boolean",
     "minus",
@@ -9287,6 +10983,17 @@
     "rectangle",
     "shape",
     "subtract square"
+  ],
+  "subway": [
+    "city",
+    "metro",
+    "rail",
+    "station",
+    "train",
+    "transit",
+    "transport",
+    "tunnel",
+    "underground"
   ],
   "suitcase": [
     "baggage",
@@ -9351,6 +11058,39 @@
     "switch",
     "transfer"
   ],
+  "swimming-pool": [
+    "hotel",
+    "ladder",
+    "spa",
+    "sport",
+    "summer",
+    "swim",
+    "swimming pool",
+    "water",
+    "waves"
+  ],
+  "sword": [
+    "attack",
+    "battle",
+    "blade",
+    "crossed",
+    "fight",
+    "game",
+    "knight",
+    "swords",
+    "weapon"
+  ],
+  "tabs": [
+    "browser",
+    "folder",
+    "interface",
+    "multiple",
+    "navigation",
+    "pages",
+    "tab",
+    "ui",
+    "window"
+  ],
   "tag": [
     "category",
     "label",
@@ -9383,6 +11123,18 @@
     "minimal",
     "plain",
     "television simple"
+  ],
+  "tennis-ball": [
+    "court",
+    "game",
+    "match",
+    "play",
+    "racket",
+    "round",
+    "sphere",
+    "sport",
+    "tennis ball",
+    "tournament"
   ],
   "terminal": [
     "code",
@@ -9661,6 +11413,29 @@
     "typography",
     "underlined"
   ],
+  "text-wrap": [
+    "editor",
+    "font",
+    "formatting",
+    "line break",
+    "newline",
+    "overflow",
+    "paragraph",
+    "return",
+    "text wrap",
+    "typography"
+  ],
+  "textbox": [
+    "cursor",
+    "entry",
+    "field",
+    "form",
+    "input",
+    "placeholder",
+    "text",
+    "type",
+    "ui"
+  ],
   "thermometer": [
     "measure",
     "temperature",
@@ -9725,6 +11500,17 @@
     "next",
     "toggle right"
   ],
+  "toilet": [
+    "bathroom",
+    "bowl",
+    "home",
+    "lavatory",
+    "plumbing",
+    "restroom",
+    "sanitary",
+    "washroom",
+    "wc"
+  ],
   "tote": [
     "bag",
     "carry",
@@ -9739,6 +11525,17 @@
     "shopping",
     "tote simple"
   ],
+  "tractor": [
+    "agriculture",
+    "crop",
+    "farm",
+    "farming",
+    "field",
+    "harvest",
+    "machine",
+    "rural",
+    "vehicle"
+  ],
   "trademark": [
     "brand",
     "legal",
@@ -9751,6 +11548,42 @@
     "registered",
     "symbol",
     "trademark registered"
+  ],
+  "traffic-light": [
+    "control",
+    "crossing",
+    "flow",
+    "lights",
+    "regulation",
+    "road",
+    "routing",
+    "semaphore",
+    "signal",
+    "stop",
+    "street",
+    "traffic light"
+  ],
+  "tram": [
+    "city",
+    "light rail",
+    "public transport",
+    "rail",
+    "streetcar",
+    "train",
+    "transit",
+    "transport",
+    "trolley"
+  ],
+  "translate": [
+    "dictionary",
+    "i18n",
+    "international",
+    "language",
+    "locale",
+    "localization",
+    "multilingual",
+    "text",
+    "translation"
   ],
   "trash": [
     "bin",
@@ -9767,6 +11600,17 @@
     "plain",
     "remove",
     "trash simple"
+  ],
+  "tray": [
+    "archive",
+    "drawer",
+    "empty",
+    "inbox",
+    "incoming",
+    "mail",
+    "messages",
+    "queue",
+    "storage"
   ],
   "tray-arrow-down": [
     "below",
@@ -9791,6 +11635,20 @@
     "directory",
     "hierarchy",
     "nature"
+  ],
+  "tree-evergreen": [
+    "branch",
+    "christmas",
+    "conifer",
+    "directory",
+    "fir",
+    "forest",
+    "hierarchy",
+    "nature",
+    "pine",
+    "spruce",
+    "tree evergreen",
+    "wood"
   ],
   "tree-structure": [
     "branch",
@@ -10089,6 +11947,28 @@
     "team",
     "users three"
   ],
+  "van": [
+    "auto",
+    "car",
+    "delivery",
+    "family",
+    "minivan",
+    "passenger",
+    "shuttle",
+    "transport",
+    "vehicle"
+  ],
+  "vault": [
+    "bank",
+    "deposit",
+    "lock",
+    "money",
+    "protection",
+    "safe",
+    "security",
+    "storage",
+    "treasure"
+  ],
   "vector-three": [
     "3",
     "design",
@@ -10116,6 +11996,17 @@
     "snapshot",
     "video camera"
   ],
+  "video-conference": [
+    "chat",
+    "meeting",
+    "online",
+    "participants",
+    "remote",
+    "team",
+    "video call",
+    "video conference",
+    "webinar"
+  ],
   "vignette": [
     "effect",
     "filter",
@@ -10129,6 +12020,61 @@
     "virtual",
     "virtual reality",
     "vr"
+  ],
+  "voicemail": [
+    "answering machine",
+    "audio",
+    "call",
+    "message",
+    "missed",
+    "phone",
+    "recording",
+    "tape",
+    "voice"
+  ],
+  "volcano": [
+    "crater",
+    "disaster",
+    "eruption",
+    "fire",
+    "geology",
+    "lava",
+    "magma",
+    "mountain",
+    "nature"
+  ],
+  "volleyball": [
+    "ball",
+    "beach",
+    "game",
+    "match",
+    "net",
+    "play",
+    "serve",
+    "sport",
+    "team"
+  ],
+  "wall": [
+    "barrier",
+    "block",
+    "brick",
+    "bricks",
+    "building",
+    "construction",
+    "firewall",
+    "masonry",
+    "structure"
+  ],
+  "warehouse": [
+    "building",
+    "depot",
+    "garage",
+    "goods",
+    "inventory",
+    "logistics",
+    "stock",
+    "storage",
+    "supply"
   ],
   "warning": [
     "alert",
@@ -10165,6 +12111,18 @@
     "shape",
     "stop",
     "warning octagon"
+  ],
+  "washing-machine": [
+    "appliance",
+    "clean",
+    "clothes",
+    "drum",
+    "home",
+    "household",
+    "laundry",
+    "wash",
+    "washer",
+    "washing machine"
   ],
   "watch": [
     "clock",
@@ -10232,6 +12190,28 @@
     "ripple",
     "sea",
     "water"
+  ],
+  "webcam": [
+    "call",
+    "camera",
+    "computer",
+    "conference",
+    "device",
+    "online",
+    "record",
+    "streaming",
+    "video"
+  ],
+  "webhook": [
+    "api",
+    "automation",
+    "callback",
+    "connection",
+    "developer",
+    "event",
+    "hook",
+    "integration",
+    "trigger"
   ],
   "wifi-high": [
     "connection",
@@ -10302,6 +12282,17 @@
     "gust",
     "weather"
   ],
+  "wine": [
+    "alcohol",
+    "bar",
+    "beverage",
+    "celebration",
+    "drink",
+    "glass",
+    "red wine",
+    "restaurant",
+    "sommelier"
+  ],
   "x": [
     "cancel",
     "close",
@@ -10329,5 +12320,17 @@
     "remove",
     "shape",
     "x square"
+  ],
+  "yin-yang": [
+    "balance",
+    "chinese",
+    "duality",
+    "harmony",
+    "philosophy",
+    "symbol",
+    "tao",
+    "taoism",
+    "yin yang",
+    "zen"
   ]
 }

@@ -14,6 +14,11 @@
     "changed": "2026-12-15",
     "hash": "d567027ff693"
   },
+  "air-conditioner": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e68596ba5790"
+  },
   "air-traffic-control": {
     "added": "0",
     "changed": "2026-09-05",
@@ -159,6 +164,11 @@
     "changed": "2026-09-05",
     "hash": "f9b3c5f18162"
   },
+  "antenna": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "8dc58cf5341d"
+  },
   "aperture": {
     "added": "0",
     "changed": "2026-09-05",
@@ -188,6 +198,11 @@
     "added": "0",
     "changed": "2026-09-05",
     "hash": "5f7538e6d71f"
+  },
+  "ar-cube": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d5b6bde357b1"
   },
   "archive": {
     "added": "0",
@@ -704,6 +719,11 @@
     "changed": "2026-09-05",
     "hash": "3a59051063ab"
   },
+  "aspect-ratio": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "59aab850c702"
+  },
   "asterisk": {
     "added": "0",
     "changed": "2026-09-05",
@@ -768,6 +788,11 @@
     "added": "2026-08-08",
     "changed": "2026-09-05",
     "hash": "09ce3bb761fb"
+  },
+  "ballot-box": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "22353a1a3604"
   },
   "bandaids": {
     "added": "2026-08-08",
@@ -1109,6 +1134,26 @@
     "changed": "2026-09-05",
     "hash": "5f4369906213"
   },
+  "border-all": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "56bf5e4267b3"
+  },
+  "border-none": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "78315301d680"
+  },
+  "border-outer": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c28b28eeccad"
+  },
+  "border-style": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "2eb186f37024"
+  },
   "boules": {
     "added": "2026-08-06",
     "changed": "2026-09-05",
@@ -1393,6 +1438,11 @@
     "added": "2026-08-09",
     "changed": "2026-09-05",
     "hash": "e0c15ba8f3c8"
+  },
+  "caravan": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "07adca8b61dc"
   },
   "cardholder": {
     "added": "2026-08-09",
@@ -1839,6 +1889,31 @@
     "changed": "2026-09-05",
     "hash": "46ca5eb0390b"
   },
+  "chess-bishop": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "a172f40871c5"
+  },
+  "chess-king": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "2a141dacec29"
+  },
+  "chess-knight": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "8a0d282811b0"
+  },
+  "chess-queen": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c8663c0699c5"
+  },
+  "chess-rook": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "4ba211b3004b"
+  },
   "church": {
     "added": "2026-08-10",
     "changed": "2026-09-05",
@@ -1904,10 +1979,25 @@
     "changed": "2026-09-05",
     "hash": "c08f168f5d7c"
   },
+  "clear-formatting": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b167e394ce74"
+  },
   "clipboard": {
     "added": "2026-08-10",
     "changed": "2026-09-05",
     "hash": "78341bd840c5"
+  },
+  "clipboard-check": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f0e6e9af7efb"
+  },
+  "clipboard-list": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "66904a767610"
   },
   "clipboard-text": {
     "added": "2026-08-10",
@@ -2109,6 +2199,11 @@
     "changed": "2026-09-05",
     "hash": "dc6eea9740fd"
   },
+  "comment-quote": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "835999bb0fb8"
+  },
   "compass": {
     "added": "2026-08-12",
     "changed": "2026-09-05",
@@ -2129,6 +2224,11 @@
     "changed": "2026-09-05",
     "hash": "044f5a2cb31c"
   },
+  "cone": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c0bc99e7781e"
+  },
   "confetti": {
     "added": "2026-08-12",
     "changed": "2026-09-05",
@@ -2138,6 +2238,11 @@
     "added": "2026-08-12",
     "changed": "2026-09-05",
     "hash": "a735fb37f5a7"
+  },
+  "contract": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "040a5ccae3eb"
   },
   "cookie": {
     "added": "2026-08-12",
@@ -2364,6 +2469,11 @@
     "changed": "2026-09-05",
     "hash": "ff9e1ab57f9c"
   },
+  "dart": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b6cc60f5e868"
+  },
   "database": {
     "added": "2026-08-14",
     "changed": "2026-09-05",
@@ -2584,6 +2694,11 @@
     "changed": "2026-09-05",
     "hash": "e2d5a69bbd7c"
   },
+  "drag-drop": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e39c7fc4879f"
+  },
   "dress": {
     "added": "2026-08-14",
     "changed": "2026-09-05",
@@ -2639,6 +2754,16 @@
     "changed": "2026-09-05",
     "hash": "777ed43be1c5"
   },
+  "earbuds": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "cd838935b987"
+  },
+  "easel": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0f16a6d3e84e"
+  },
   "egg": {
     "added": "2026-08-14",
     "changed": "2026-09-05",
@@ -2663,6 +2788,11 @@
     "added": "2026-08-14",
     "changed": "2026-09-05",
     "hash": "06804f5daf12"
+  },
+  "ellipse": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "5e49c9b629c5"
   },
   "empty": {
     "added": "2026-08-14",
@@ -2699,6 +2829,11 @@
     "changed": "2026-12-15",
     "hash": "ed510dbb2ff7"
   },
+  "equals": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "57c376ff22aa"
+  },
   "eraser": {
     "added": "0",
     "changed": "2026-09-05",
@@ -2713,6 +2848,11 @@
     "added": "2026-08-14",
     "changed": "2026-09-05",
     "hash": "e7c61bb7c84f"
+  },
+  "ethernet": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "dfff605012e8"
   },
   "exam": {
     "added": "2026-08-14",
@@ -2774,6 +2914,11 @@
     "changed": "2026-09-05",
     "hash": "2ed29ed5423c"
   },
+  "face-id": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "577ab7364839"
+  },
   "face-mask": {
     "added": "2026-08-14",
     "changed": "2026-09-05",
@@ -2828,6 +2973,11 @@
     "added": "2026-08-14",
     "changed": "2026-09-05",
     "hash": "603fa32501c2"
+  },
+  "faucet": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0b0c6e437fb2"
   },
   "feather": {
     "added": "2026-08-14",
@@ -3068,6 +3218,11 @@
     "added": "2026-08-14",
     "changed": "2026-09-05",
     "hash": "cf3af585c85a"
+  },
+  "find-replace": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "da8c9ea4c9ed"
   },
   "fingerprint": {
     "added": "2026-08-14",
@@ -3344,6 +3499,11 @@
     "changed": "2026-09-05",
     "hash": "1d3e59644e14"
   },
+  "gantt-chart": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f4a23be4c2d0"
+  },
   "garage": {
     "added": "2026-08-17",
     "changed": "2026-09-05",
@@ -3383,6 +3543,11 @@
     "added": "2026-08-17",
     "changed": "2026-09-05",
     "hash": "d42cf0f5c259"
+  },
+  "gem": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "1a3132f51d81"
   },
   "gender-female": {
     "added": "2026-08-17",
@@ -3624,15 +3789,40 @@
     "changed": "2026-09-05",
     "hash": "ed8f24b7d120"
   },
+  "group-objects": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "17a84203b5b8"
+  },
   "guitar": {
     "added": "2026-08-18",
     "changed": "2026-09-05",
     "hash": "f0057fc649ad"
   },
+  "hamburger": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "209aad862937"
+  },
   "hammer": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "a2020e1389df"
+  },
+  "hand": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "cab510fb56cb"
+  },
+  "hand-coins": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e143ef863c13"
+  },
+  "hand-heart": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "3506ffd2c12b"
   },
   "hand-pointing": {
     "added": "2026-08-29",
@@ -3664,6 +3854,11 @@
     "changed": "2026-09-05",
     "hash": "215ef2b05dd7"
   },
+  "handshake": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "a02d74200f3e"
+  },
   "hard-drive": {
     "added": "2026-08-18",
     "changed": "2026-09-05",
@@ -3684,10 +3879,30 @@
     "changed": "2026-09-05",
     "hash": "73b798f1b6e9"
   },
+  "haze": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "6fcc4285714f"
+  },
+  "hdr": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "1c61ba86775f"
+  },
+  "head-circuit": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "08c3dc69dd96"
+  },
   "headphones": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "480989897498"
+  },
+  "headset": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "209bca6b4357"
   },
   "heart": {
     "added": "2026-08-08",
@@ -3709,6 +3924,11 @@
     "changed": "2026-09-05",
     "hash": "65348cba5fe3"
   },
+  "helicopter": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "8ebb96d192e9"
+  },
   "hexagon": {
     "added": "0",
     "changed": "2026-09-05",
@@ -3718,6 +3938,16 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "727d40e08794"
+  },
+  "highlighter": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "7a4bdf827e08"
+  },
+  "horse": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "eeb38dedfdda"
   },
   "hospital": {
     "added": "2026-12-15",
@@ -3754,6 +3984,16 @@
     "changed": "2026-09-05",
     "hash": "12aa1ae66f72"
   },
+  "hurricane": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d2376015a8be"
+  },
+  "ice-cream": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "a35d18e5ab8a"
+  },
   "identification-badge": {
     "added": "2026-08-18",
     "changed": "2026-09-05",
@@ -3789,6 +4029,11 @@
     "changed": "2026-09-05",
     "hash": "fe689e7b9d8a"
   },
+  "infinity": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "2848c7713e00"
+  },
   "info": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -3819,6 +4064,21 @@
     "changed": "2026-09-05",
     "hash": "21296e4bc9f1"
   },
+  "invoice": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "3458175f314f"
+  },
+  "island": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0d0e6da2ec15"
+  },
+  "joystick": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "fabab3462f60"
+  },
   "kanban": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -3848,6 +4108,11 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "45f6b06b1dd6"
+  },
+  "lasso": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "539c52650e2b"
   },
   "layout": {
     "added": "0",
@@ -3889,6 +4154,11 @@
     "changed": "2026-09-05",
     "hash": "387b83d937e9"
   },
+  "lifebuoy": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0664c47ba307"
+  },
   "lightbulb": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -3898,6 +4168,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "6990702d33aa"
+  },
+  "lighthouse": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f97a6a6a5895"
   },
   "lightning": {
     "added": "2026-08-19",
@@ -3913,6 +4188,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "43ae22ad0172"
+  },
+  "line-height": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "6995443748aa"
   },
   "line-segment": {
     "added": "2026-08-29",
@@ -4044,6 +4324,11 @@
     "changed": "2026-09-05",
     "hash": "15e2e38c001b"
   },
+  "lungs": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "417936e301e4"
+  },
   "magic-wand": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -4074,6 +4359,11 @@
     "changed": "2026-09-05",
     "hash": "53b6c6e0d9ca"
   },
+  "mailbox": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "80d3f298fed1"
+  },
   "map-pin-line": {
     "added": "2026-08-18",
     "changed": "2026-09-05",
@@ -4098,6 +4388,16 @@
     "added": "2026-08-18",
     "changed": "2026-09-05",
     "hash": "954deaf80e6e"
+  },
+  "martini": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b15510c005e2"
+  },
+  "masks-theater": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0393c53a1a6f"
   },
   "math-operations": {
     "added": "2026-08-29",
@@ -4129,6 +4429,16 @@
     "changed": "2026-09-05",
     "hash": "e6375531e1e0"
   },
+  "memory": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "349ea9a408ba"
+  },
+  "meteor": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "43f5a9768333"
+  },
   "microphone": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -4138,6 +4448,21 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "dc3c3186eba2"
+  },
+  "microphone-stage": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "71061b0162a9"
+  },
+  "microscope": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f37d01d5cca9"
+  },
+  "microwave": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "950851da7dce"
   },
   "minus": {
     "added": "2026-08-29",
@@ -4153,6 +4478,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "e11f13ab03ee"
+  },
+  "money": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e270147d8b15"
   },
   "monitor": {
     "added": "2026-08-29",
@@ -4178,6 +4508,16 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "3c0406350064"
+  },
+  "moped": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d6c919ca3b2c"
+  },
+  "mosque": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "50fca424ffde"
   },
   "motorcycle": {
     "added": "2026-12-15",
@@ -4268,6 +4608,16 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "d958c88a2f68"
+  },
+  "newspaper": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "7bb301ccf8ad"
+  },
+  "noodles": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "25684af41088"
   },
   "not-equals": {
     "added": "2026-08-29",
@@ -4459,25 +4809,80 @@
     "changed": "2026-09-05",
     "hash": "70e2c501540b"
   },
+  "numpad": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "14797a63b26d"
+  },
+  "nurse": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "7f518cf9a9b0"
+  },
   "octagon": {
     "added": "0",
     "changed": "2026-09-05",
     "hash": "ea5edd4d6cb5"
+  },
+  "omega": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0d13f85c5e5f"
+  },
+  "opacity": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "13614331a27b"
+  },
+  "option": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "11f4fa5c2355"
+  },
+  "outlet": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f147405ed75b"
+  },
+  "oven": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "2fb0b557f7f3"
   },
   "package": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "0b7c01b576aa"
   },
+  "page-break": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0f9c5314ffd3"
+  },
   "paint-brush": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "5e6813970167"
   },
+  "paint-bucket": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e3c1f49c9171"
+  },
+  "paint-roller": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "ac0f99d78a12"
+  },
   "palette": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "862cdfe840f5"
+  },
+  "panorama": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c47aaac8e628"
   },
   "paper-plane": {
     "added": "2026-08-19",
@@ -4499,10 +4904,30 @@
     "changed": "2026-09-05",
     "hash": "883429c291e0"
   },
+  "paragraph": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "150b190dae08"
+  },
   "parallelogram": {
     "added": "0",
     "changed": "2026-09-05",
     "hash": "c60cc0c831ad"
+  },
+  "passport": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "4067af3b4dc6"
+  },
+  "password": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "69480d4966be"
+  },
+  "path": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c6ccb75dd1b1"
   },
   "pause": {
     "added": "2026-08-09",
@@ -4514,6 +4939,11 @@
     "changed": "2026-09-05",
     "hash": "743c0023f279"
   },
+  "paw-print": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "68049a963617"
+  },
   "peace": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -4523,6 +4953,16 @@
     "added": "0",
     "changed": "2026-09-05",
     "hash": "399a44a3c88f"
+  },
+  "pen-nib": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c3e3c445a1e9"
+  },
+  "pencil-ruler": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "dace47b2e447"
   },
   "pencil-simple": {
     "added": "0",
@@ -4553,6 +4993,41 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "fd3d03573914"
+  },
+  "person": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "1eee18b33f0f"
+  },
+  "person-bike": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "acaab7bb327f"
+  },
+  "person-hike": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "74df3160f917"
+  },
+  "person-meditate": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "3e2476c9401f"
+  },
+  "person-run": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "2dcd13f4edee"
+  },
+  "person-swim": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "0b810e4b969a"
+  },
+  "person-walk": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "fdd55a10fe9f"
   },
   "perspective": {
     "added": "0",
@@ -4614,6 +5089,16 @@
     "changed": "2026-09-05",
     "hash": "823811f0385a"
   },
+  "pi": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d0af66e60a14"
+  },
+  "piano-keys": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "25372a2b8f8d"
+  },
   "picture-in-picture": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -4629,10 +5114,30 @@
     "changed": "2026-12-15",
     "hash": "e3dc8ee622f9"
   },
+  "ping-pong": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "67212574128b"
+  },
+  "pizza": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "7f8f148d2179"
+  },
   "placeholder": {
     "added": "0",
     "changed": "2026-09-05",
     "hash": "581ed8842859"
+  },
+  "planet": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "66c6de8ad079"
+  },
+  "plant": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "af55a7825c16"
   },
   "play": {
     "added": "2026-08-09",
@@ -4694,10 +5199,20 @@
     "changed": "2026-09-05",
     "hash": "5e93a945e040"
   },
+  "podcast": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b3c74b4ab6b7"
+  },
   "power": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "63488abf13de"
+  },
+  "prescription": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f69e32e98ecb"
   },
   "presentation": {
     "added": "2026-08-19",
@@ -4723,6 +5238,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "732f831ca111"
+  },
+  "projector": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "4081f855f693"
   },
   "pulse": {
     "added": "2026-08-29",
@@ -4774,15 +5294,35 @@
     "changed": "2026-12-15",
     "hash": "41a93ed81eae"
   },
+  "rabbit": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "464467c79e4e"
+  },
+  "radar": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "60eeb7409b6f"
+  },
   "radical": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "52285ee4845c"
   },
+  "radio": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "4f1edb2cfeb5"
+  },
   "radio-button": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "eb281945b08a"
+  },
+  "radioactive": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "53e98026149d"
   },
   "rainbow": {
     "added": "2026-08-29",
@@ -4793,6 +5333,11 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "4efbeb0f1e0a"
+  },
+  "ranking": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "37d662a455ad"
   },
   "receipt": {
     "added": "2026-08-29",
@@ -4824,6 +5369,16 @@
     "changed": "2026-09-05",
     "hash": "9ac4f33b0c8d"
   },
+  "refrigerator": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "61c323176d79"
+  },
+  "remote-control": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d54f44197aa4"
+  },
   "repeat": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -4844,6 +5399,16 @@
     "changed": "2026-09-05",
     "hash": "8cbbfb67b184"
   },
+  "ribbon": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "17030c1b614f"
+  },
+  "road": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b60ef8c0dc23"
+  },
   "robot": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -4853,6 +5418,16 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "0386fb58f0ad"
+  },
+  "rotate-3d": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "789af038808b"
+  },
+  "router": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f4b641653db2"
   },
   "rows": {
     "added": "0",
@@ -4869,15 +5444,40 @@
     "changed": "2026-09-05",
     "hash": "8931e3948a85"
   },
+  "rss": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "737ee2405e8e"
+  },
   "ruler": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "dd72aec66625"
   },
+  "sailboat": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f474052f0c5e"
+  },
+  "satellite": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "6ad8366cdbb8"
+  },
+  "scales": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e142cd1d566b"
+  },
   "scan": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "81fad4619a1d"
+  },
+  "school": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c08f5d82e315"
   },
   "scissors": {
     "added": "2026-12-15",
@@ -4893,6 +5493,26 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "5660e4a925df"
+  },
+  "screwdriver": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "453a53cad851"
+  },
+  "scribble": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b6007534bbbd"
+  },
+  "scroll": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "bf76ef7afa03"
+  },
+  "sd-card": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "814ea27af7e5"
   },
   "seal": {
     "added": "2026-08-29",
@@ -4954,6 +5574,11 @@
     "changed": "2026-09-05",
     "hash": "b525329058dd"
   },
+  "shapes": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "1d45696394f0"
+  },
   "share-network": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -4999,6 +5624,16 @@
     "changed": "2026-09-05",
     "hash": "3d893620c6dd"
   },
+  "ship": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "c28fc387ca58"
+  },
+  "shirt": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "233451af0ff1"
+  },
   "shopping-bag": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -5018,6 +5653,16 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "b0b3238919f2"
+  },
+  "shovel": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d9b52fb20953"
+  },
+  "shower": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "90b70b57172b"
   },
   "shuffle": {
     "added": "2026-08-29",
@@ -5054,6 +5699,26 @@
     "changed": "2026-09-05",
     "hash": "d289a60318db"
   },
+  "signature": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "23770ab394e9"
+  },
+  "signpost": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "4da24f1a626c"
+  },
+  "sim-card": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b823a3f59cb2"
+  },
+  "siren": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "997e8ccf2204"
+  },
   "skip-back": {
     "added": "2026-08-09",
     "changed": "2026-09-05",
@@ -5073,6 +5738,11 @@
     "added": "2026-08-09",
     "changed": "2026-09-05",
     "hash": "cd0e2f1d894f"
+  },
+  "skull": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b4086846b891"
   },
   "sliders": {
     "added": "2026-08-19",
@@ -5139,10 +5809,30 @@
     "changed": "2026-09-05",
     "hash": "a047b403da1a"
   },
+  "snooze": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "904f1d59c30e"
+  },
   "snowflake": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "02b2bfef7125"
+  },
+  "soap": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "bda07f7a8e5d"
+  },
+  "soccer-ball": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "a9c4cf72fba8"
+  },
+  "solar-panel": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "b88a565c6dd0"
   },
   "sort-ascending": {
     "added": "2026-08-19",
@@ -5154,6 +5844,11 @@
     "changed": "2026-09-05",
     "hash": "d82ca4f773ab"
   },
+  "spade": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "6e3b59f49822"
+  },
   "sparkle": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -5163,6 +5858,11 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "ab13a2e61945"
+  },
+  "speaker-hifi": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "5a5c49624bee"
   },
   "speaker-high": {
     "added": "2026-08-07",
@@ -5214,6 +5914,11 @@
     "changed": "2026-09-05",
     "hash": "6260f2db363d"
   },
+  "spellcheck": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d29078191d62"
+  },
   "spinner": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -5233,6 +5938,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "aff3ebd82538"
+  },
+  "spray-can": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "335c23c77cfb"
   },
   "square": {
     "added": "0",
@@ -5289,6 +5999,11 @@
     "changed": "2026-09-05",
     "hash": "8566adbbfd16"
   },
+  "stamp": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "700f84a78452"
+  },
   "standard-definition": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5308,6 +6023,11 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "de082c0897d1"
+  },
+  "steering-wheel": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "8394921cdcac"
   },
   "steps": {
     "added": "2026-08-29",
@@ -5329,6 +6049,11 @@
     "changed": "2026-09-05",
     "hash": "964c9fd967b1"
   },
+  "stop-circle": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "594ca7ed914b"
+  },
   "storefront": {
     "added": "2026-08-19",
     "changed": "2026-09-05",
@@ -5349,6 +6074,11 @@
     "changed": "2026-09-05",
     "hash": "c28cc0813aad"
   },
+  "subtitles": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "9bc0cf96186b"
+  },
   "subtract": {
     "added": "0",
     "changed": "2026-09-05",
@@ -5358,6 +6088,11 @@
     "added": "0",
     "changed": "2026-09-05",
     "hash": "1f3373244eb2"
+  },
+  "subway": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "bf61e65c1b00"
   },
   "suitcase": {
     "added": "2026-08-29",
@@ -5404,6 +6139,16 @@
     "changed": "2026-09-05",
     "hash": "c8ab519e90b6"
   },
+  "swimming-pool": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f14f87ec21fd"
+  },
+  "sword": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "7eb59d0f5aad"
+  },
   "syringe": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -5413,6 +6158,11 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "ad982a95b910"
+  },
+  "tabs": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "615e6ce4a5b6"
   },
   "tag": {
     "added": "2026-08-19",
@@ -5448,6 +6198,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "4c0e728456b0"
+  },
+  "tennis-ball": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "11a247adada8"
   },
   "tent": {
     "added": "2026-12-15",
@@ -5589,6 +6344,16 @@
     "changed": "2026-09-05",
     "hash": "917749133b24"
   },
+  "text-wrap": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "7338558378d5"
+  },
+  "textbox": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "d1611a5dadf8"
+  },
   "thermometer": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5649,6 +6414,11 @@
     "changed": "2026-09-05",
     "hash": "8112b2922c5f"
   },
+  "toilet": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "965251fca519"
+  },
   "toolbox": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -5674,6 +6444,11 @@
     "changed": "2026-09-05",
     "hash": "40cc3380f710"
   },
+  "tractor": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "345311539da1"
+  },
   "trademark": {
     "added": "2026-08-29",
     "changed": "2026-09-05",
@@ -5684,10 +6459,25 @@
     "changed": "2026-09-05",
     "hash": "ab87d83198fd"
   },
+  "traffic-light": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f6ac5a0d201e"
+  },
   "train": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "a16dbcf959d3"
+  },
+  "tram": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "5f8f30f6a6b5"
+  },
+  "translate": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "e28053d5beda"
   },
   "trash": {
     "added": "2026-08-29",
@@ -5698,6 +6488,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "283ea9a1481c"
+  },
+  "tray": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "838c07ede219"
   },
   "tray-arrow-down": {
     "added": "2026-08-19",
@@ -5713,6 +6508,11 @@
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "7a2dd9a0f700"
+  },
+  "tree-evergreen": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "9a5e5a9fabe3"
   },
   "tree-structure": {
     "added": "2026-08-29",
@@ -5889,6 +6689,16 @@
     "changed": "2026-09-05",
     "hash": "ad7c3554b025"
   },
+  "van": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "8ddf7cc99edb"
+  },
+  "vault": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "073a883e27d5"
+  },
   "vector-three": {
     "added": "0",
     "changed": "2026-09-05",
@@ -5909,6 +6719,11 @@
     "changed": "2026-12-15",
     "hash": "6e7ea3dfefaa"
   },
+  "video-conference": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "28e946dda01d"
+  },
   "vignette": {
     "added": "0",
     "changed": "2026-09-05",
@@ -5924,10 +6739,35 @@
     "changed": "2026-12-15",
     "hash": "67443890f0a9"
   },
+  "voicemail": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "9419bd8b2eca"
+  },
+  "volcano": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "364e031c3e69"
+  },
+  "volleyball": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "2d59e6a5fd2a"
+  },
+  "wall": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "51080b9a7eca"
+  },
   "wallet": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
     "hash": "7f86c4de6351"
+  },
+  "warehouse": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "387629118196"
   },
   "warning": {
     "added": "2026-08-29",
@@ -5948,6 +6788,11 @@
     "added": "2026-08-19",
     "changed": "2026-09-05",
     "hash": "fe0279b78b8a"
+  },
+  "washing-machine": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "93a8055d1afb"
   },
   "watch": {
     "added": "0",
@@ -5989,6 +6834,16 @@
     "changed": "2026-09-05",
     "hash": "6c682cf1e460"
   },
+  "webcam": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "f7789d85b986"
+  },
+  "webhook": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "1e2886e5dc93"
+  },
   "wheelchair": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -6029,6 +6884,11 @@
     "changed": "2026-09-05",
     "hash": "5c230ce11296"
   },
+  "wine": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "ae5222f4e225"
+  },
   "wrench": {
     "added": "2026-12-15",
     "changed": "2026-12-15",
@@ -6048,5 +6908,10 @@
     "added": "2026-08-29",
     "changed": "2026-09-05",
     "hash": "3ecc5bc39b07"
+  },
+  "yin-yang": {
+    "added": "2026-12-23",
+    "changed": "2026-12-23",
+    "hash": "4759362d7a77"
   }
 }

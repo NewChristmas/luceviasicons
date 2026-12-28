@@ -1,7 +1,7 @@
 # lucevias
 
 React components for the [Lucevias](https://luceviasicons.com) icon set — a
-growing open-source library drawn on a single 24×24 grid, in four weights.
+growing open-source library drawn on a single 24×24 grid, in six weights.
 
 **[Browse the catalog →](https://luceviasicons.com)**
 
@@ -29,7 +29,7 @@ name for each one.
 | --- | --- | --- | --- |
 | `size` | `number \| string` | `24` | Side of the square, in pixels |
 | `color` | `string` | `currentColor` | Stroke and fill color |
-| `weight` | `'thin' \| 'light' \| 'regular' \| 'bold'` | `'regular'` | Line weight |
+| `weight` | `'thin' \| 'light' \| 'regular' \| 'bold' \| 'fill' \| 'duotone'` | `'regular'` | Line weight |
 
 Anything else is forwarded to the `<svg>` element, so `className`, `onClick`,
 `aria-label`, `ref` and the rest work as expected.
@@ -53,17 +53,43 @@ container — for the common case no prop is needed at all:
 <Basket weight="light" />
 <Basket />              {/* regular */}
 <Basket weight="bold" />
+<Basket weight="fill" />
+<Basket weight="duotone" />
 ```
 
 A weight that has not been drawn yet falls back to `regular` rather than
 rendering nothing.
 
+### One weight, a fifth of the size
+
+An icon imported from `lucevias` brings all six weights, because `weight` can
+change at any moment. If your app draws its icons in one weight, import them
+from that weight:
+
+```jsx
+import { Basket } from 'lucevias/regular'
+
+<Basket size={24} />
+```
+
+There is a path for every weight: `lucevias/thin`, `lucevias/light`,
+`lucevias/regular`, `lucevias/bold`, `lucevias/fill` and `lucevias/duotone`. The
+names and props are the same, only without `weight`. Two weights in one file
+need an alias:
+
+```jsx
+import { Heart } from 'lucevias/regular'
+import { Heart as HeartFill } from 'lucevias/fill'
+
+{isLiked ? <HeartFill /> : <Heart />}
+```
+
 ## Tree-shaking
 
-Importing one icon costs about **9 KB**, not the whole library. Every component
-is marked `/* #__PURE__ */`, without which a bundler treats the `forwardRef`
-call as a side effect and keeps all of them — the difference between 9 KB and
-185 KB.
+An app gets only the icons it imports, not the whole library: about **5 KB** an
+icon from `lucevias` and **1 KB** from `lucevias/regular`, minified and gzipped.
+Every component is marked `/* #__PURE__ */`, without which a bundler treats the
+`forwardRef` call as a side effect and keeps all of them.
 
 Nothing to configure: any modern bundler (Vite, webpack 5, Rollup, esbuild)
 drops the unused ones on its own.

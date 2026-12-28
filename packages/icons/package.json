@@ -15,6 +15,30 @@
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
+    },
+    "./thin": {
+      "types": "./dist/thin.d.ts",
+      "import": "./dist/thin.js"
+    },
+    "./light": {
+      "types": "./dist/light.d.ts",
+      "import": "./dist/light.js"
+    },
+    "./regular": {
+      "types": "./dist/regular.d.ts",
+      "import": "./dist/regular.js"
+    },
+    "./bold": {
+      "types": "./dist/bold.d.ts",
+      "import": "./dist/bold.js"
+    },
+    "./fill": {
+      "types": "./dist/fill.d.ts",
+      "import": "./dist/fill.js"
+    },
+    "./duotone": {
+      "types": "./dist/duotone.d.ts",
+      "import": "./dist/duotone.js"
     }
   },
   "scripts": {

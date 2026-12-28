@@ -1,6 +1,6 @@
 /**
  * Builds the `lucevias` npm package: a React component per icon plus an index
- * with re-exports.
+ * with re-exports, and the same icons once more per weight (`lucevias/regular`).
  *
  * The source is `packages/core/svg` through the shared parsing in
  * `svg-source.mjs`: the package and the `@luceviasicons/core` metadata grow from the same files.
@@ -85,25 +85,46 @@ export const IconBase = /* #__PURE__ */ forwardRef<SVGSVGElement, BaseProps>(fun
 `,
 )
 
+// --- drawings --------------------------------------------------------------
+
+// The markup is apart from the components because two entries need it: the
+// index with all weights and `lucevias/<weight>` with one. Shared, it is in the
+// package once; a second copy would double 17 MB.
+//
+// One file sorted by icon, not a file per weight. The weights of an icon are
+// nearly the same paths, and gzip finds the repeats only when they are close:
+// split by weight, an app that imports from the index would get heavier.
+const drawing = (name, weight) => `${componentName(name)}_${weight}`
+
+writeFileSync(
+  join(SRC, 'drawings.tsx'),
+  icons
+    .flatMap(({ name, variants }) =>
+      Object.entries(variants).map(
+        ([weight, markup]) => `export const ${drawing(name, weight)} = (
+  <>
+    ${toJsxAttrs(markup).replace(/></g, '>\n    <')}
+  </>
+)
+`,
+      ),
+    )
+    .join('\n'),
+)
+
 // --- one component per icon ---------------------------------------------
 
 for (const { name, variants, viewBox } of icons) {
   const component = componentName(name)
-  const entries = Object.entries(variants)
-    .map(
-      ([w, markup]) =>
-        `  ${w}: (\n    <>\n      ${toJsxAttrs(markup).replace(/></g, '>\n      <')}\n    </>\n  ),`,
-    )
-    .join('\n')
+  const weights = Object.keys(variants)
 
   writeFileSync(
     join(SRC, 'icons', `${component}.tsx`),
     `import { forwardRef } from 'react'
 import { IconBase, type IconProps } from '../Icon'
+import { ${weights.map((w) => `${drawing(name, w)} as ${w}`).join(', ')} } from '../drawings'
 
-const variants = {
-${entries}
-}
+const variants = { ${weights.join(', ')} }
 
 /**
  * ${name}
@@ -116,6 +137,37 @@ export const ${component} = /* #__PURE__ */ forwardRef<SVGSVGElement, IconProps>
     return <IconBase ref={ref} viewBox="${viewBox}" variants={variants} {...props} />
   },
 )
+`,
+  )
+}
+
+// --- one entry per weight -------------------------------------------------
+
+// An app that draws one weight downloads the other five with every icon: the
+// bundler can't know which `weight` a component gets. Here there is nothing to
+// choose, so there is nothing extra to download.
+for (const weight of WEIGHTS) {
+  writeFileSync(
+    join(SRC, `${weight}.tsx`),
+    `import { forwardRef } from 'react'
+import { IconBase, type IconProps as AllProps } from './Icon'
+import * as drawings from './drawings'
+
+/** Props of an icon in one weight: there is no \`weight\` to choose. */
+export type IconProps = Omit<AllProps, ${weight === 'duotone' ? "'weight'" : "'weight' | 'accentColor'"}>
+
+${icons
+  .map(({ name, variants, viewBox }) => {
+    const component = componentName(name)
+    // a weight that is not drawn falls back to regular, as in the index
+    const drawn = drawing(name, variants[weight] ? weight : 'regular')
+    // the drawing goes in as `regular`, the one IconBase draws by default
+    return `/** ${name} */
+export const ${component} = /* #__PURE__ */ forwardRef<SVGSVGElement, IconProps>(function ${component}(props, ref) {
+  return <IconBase ref={ref} viewBox="${viewBox}" variants={{ regular: drawings.${drawn} }} {...props} />
+})`
+  })
+  .join('\n\n')}
 `,
   )
 }

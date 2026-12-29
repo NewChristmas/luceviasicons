@@ -50,3 +50,23 @@ jobs:
             *lucevias-icons*) ;;
             *) echo "::error::the MCP server did not answer initialize"; exit 1 ;;
           esac
+
+  # luceviasicons.com clones this repository at build time, so a merge here is
+  # invisible there until the site is built again. This asks Vercel to do that.
+  # It waits for the checks above: a broken set must not reach the catalog.
+  update-site:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Rebuild luceviasicons.com
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::The VERCEL_DEPLOY_HOOK secret is not set, so the site was not rebuilt"
+            exit 1
+          fi
+          # without the build cache: a cached node_modules could keep the old icons
+          curl --fail --silent --show-error --retry 3 --retry-all-errors -X POST "$HOOK?buildCache=false"

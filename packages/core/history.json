@@ -356,8 +356,8 @@
   },
   "arrow-elbow-left": {
     "added": "0",
-    "changed": "2026-09-05",
-    "hash": "d10cc22a7dbc"
+    "changed": "2026-12-29",
+    "hash": "af51bd9f995c"
   },
   "arrow-elbow-left-down": {
     "added": "0",
@@ -386,8 +386,8 @@
   },
   "arrow-elbow-up-left": {
     "added": "0",
-    "changed": "2026-09-05",
-    "hash": "d4e9e9d1fc86"
+    "changed": "2026-12-29",
+    "hash": "d10cc22a7dbc"
   },
   "arrow-elbow-up-right": {
     "added": "0",
@@ -456,8 +456,8 @@
   },
   "arrow-left": {
     "added": "0",
-    "changed": "2026-09-05",
-    "hash": "6bcd7ab7ab4d"
+    "changed": "2026-12-29",
+    "hash": "7805895d6927"
   },
   "arrow-line-down": {
     "added": "0",
@@ -501,8 +501,8 @@
   },
   "arrow-right": {
     "added": "0",
-    "changed": "2026-09-05",
-    "hash": "7805895d6927"
+    "changed": "2026-12-29",
+    "hash": "6bcd7ab7ab4d"
   },
   "arrow-squad-down": {
     "added": "0",
@@ -1491,13 +1491,13 @@
   },
   "caret-circle-right": {
     "added": "0",
-    "changed": "2026-09-05",
-    "hash": "7f508cf819bf"
+    "changed": "2026-12-29",
+    "hash": "c4bb7a682695"
   },
   "caret-circle-up": {
     "added": "0",
-    "changed": "2026-09-05",
-    "hash": "c4bb7a682695"
+    "changed": "2026-12-29",
+    "hash": "7f508cf819bf"
   },
   "caret-circle-up-down": {
     "added": "0",

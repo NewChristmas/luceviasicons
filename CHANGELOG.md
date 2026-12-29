@@ -8,6 +8,18 @@ The set is still growing, and coverage is uneven by design: it is drawn roughly
 alphabetically, so early letters are dense and later ones are thin. If an icon
 you need is missing, [ask for it](CONTRIBUTING.md#requesting-an-icon).
 
+## 2026-12-29 — six arrows point where their name says
+
+These icons change direction in all six weights. If you swapped them by hand to
+work around the mix-up, remove the workaround when you update.
+
+- `arrow-left` and `arrow-right` were swapped.
+- `caret-circle-up` and `caret-circle-right` were swapped.
+- `arrow-elbow-up-left` pointed down and to the left. It now goes up and turns
+  left, mirroring `arrow-elbow-up-right`.
+- `arrow-elbow-left` held that drawing before. It is now the mirror of
+  `arrow-elbow-right`.
+
 ## v0.1.1 — 2026-08-18
 
 First npm release. `@luceviasicons/core`, `lucevias` and `@luceviasicons/mcp`

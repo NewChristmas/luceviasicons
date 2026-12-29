@@ -48,6 +48,8 @@ Commit the regenerated `packages/core/assets/icons.json` — the site installs t
 package straight from this repository and never runs the generators, so a stale
 file means a stale catalog. CI checks this.
 
+Once a change is merged to `main` and CI passes, the site rebuilds by itself.
+
 ## Reporting a problem
 
 An [issue](https://github.com/NewChristmas/luceviasicons/issues/new?template=bug.yml)
